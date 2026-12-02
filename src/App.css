@@ -199,3 +199,68 @@
 .site-footer a{color:#87455f}
 .back-top{border-color:#e4b9c9}
 @media(min-width:1440px){.section:not(.skills-section)::before,.section:not(.skills-section)::after{background-image:radial-gradient(ellipse at center,#dc9ab31a,transparent 72%),radial-gradient(circle,#b8587d2e 1.25px,transparent 1.7px)}}
+
+/* High-contrast navy, white, and teal theme. */
+:root{--ink:#102638;--muted:#526575;--purple:#087f8c;--purple-dark:#102b43;--line:#d9e5ec}
+body{color:#102638;background:#fff}
+::selection{background:#b9f0ef;color:#102b43}
+.site-header{background:rgba(255,255,255,.96);border-bottom-color:#dbe7ed}
+.brand-mark{background:#12344a;color:#8ae9e3;box-shadow:0 7px 18px #12344a24}
+.nav-links a:hover,.nav-links a.active{color:#087f8c}
+.resume-link,.button-primary{background:#12344a;color:#fff}
+.resume-link:hover{background:#087f8c}
+.button-primary{box-shadow:0 7px 18px #12344a2b}
+.button-outline{border-color:#cedee7;color:#16384f}
+.hero{background-color:#f7fbfd}
+.hero h1{color:#102638}
+.hero h1 span{color:#087f8c}
+.hero .eyebrow,.section-kicker,.experience-company,.project-number{color:#087f8c}
+.hero .eyebrow:before,.hero .eyebrow:after{background:#087f8c}
+.hero-subtitle span{color:#087f8c}
+.social-row a{background:#12344a}
+.social-row a:hover{background:#087f8c}
+.portrait-wrap{background:#d8f5f2}
+.portrait-note{border-color:#d9e8ed}
+.about-section,.education-section,.projects-section{background-color:#f3f7fa}
+.focus-card{border-color:#dce7ed}
+.skills-section{background:linear-gradient(120deg,#102b43,#164e63 56%,#087f8c);color:#fff}
+.skills-section .section-heading{color:#fff}
+.skills-section .section-kicker{color:#8ae9e3}
+.skills-section:before,.skills-section:after{border-color:#ffffff26}
+.skills-section:before{box-shadow:0 0 0 36px #ffffff0c,0 0 0 74px #ffffff08}
+.skills-section:after{box-shadow:0 0 0 40px #ffffff0c,0 0 0 80px #ffffff08}
+.skills-intro{color:#d9eef2}
+.skill-grid{background:#ffffff18}
+.skill-tile{background:#f9fcfd;border-color:#e0eaef;box-shadow:0 6px 16px #071a2818}
+.skill-tile:hover{background:#fff;box-shadow:0 12px 24px #071a2828}
+.skill-icon{color:#087f8c}
+.skill-tile span:last-child{color:#142f42}
+.experience-card{border-color:#dce7ed;border-left-color:#087f8c}
+.experience-tag{border-color:#cae8e7;background:#effafa;color:#086d77}
+.company-panel{border-color:#d5e7ec;background:linear-gradient(145deg,#f8fcfd,#edf7f8)}
+.company-panel-label{color:#087f8c}
+.company-panel h4{color:#102638}
+.company-focus span{background:#fff;color:#24505d}
+.company-panel a{color:#087f8c}
+.education-card{border-color:#d8e6ec;background:linear-gradient(120deg,#fff 58%,#edf8f8)}
+.education-icon{background:linear-gradient(140deg,#159ca1,#12526b);box-shadow:0 8px 18px #087f8c30}
+.education-label,.education-card p svg{color:#087f8c}
+.tag-row span{background:#e5f3f4;color:#15515c}
+.contact-actions a{border-color:#d9e5ec}
+.contact-actions a:hover{border-color:#087f8c;color:#087f8c}
+.site-footer{background:#102b43;color:#e9f3f6}
+.site-footer a{color:#8ae9e3}
+.back-top{border-color:#5b7787}
+@media(min-width:1440px){.section:not(.skills-section)::before,.section:not(.skills-section)::after{background-image:radial-gradient(ellipse at center,#23a6a81a,transparent 72%),radial-gradient(circle,#087f8c36 1.25px,transparent 1.7px)}}
+
+/* Gentle interaction transitions and a small portrait motion. */
+.nav-links a,.brand-mark,.resume-link,.button-primary,.button-outline,.social-row a,.focus-card,.skill-tile,.project-card,.experience-card,.company-panel,.education-card,.contact-actions a,.back-top{transition:transform .24s ease,box-shadow .24s ease,background-color .24s ease,border-color .24s ease,color .24s ease}
+.brand:hover .brand-mark{transform:translateY(-2px) rotate(-4deg)}
+.focus-card:hover,.project-card:hover,.education-card:hover,.company-panel:hover{transform:translateY(-4px);box-shadow:0 14px 30px #102b4317}
+.experience-card:hover{box-shadow:0 14px 30px #102b4314}
+.button-primary:hover,.button-outline:hover,.resume-link:hover,.contact-actions a:hover,.back-top:hover{transform:translateY(-2px)}
+.portrait-wrap{animation:portrait-float 6s ease-in-out infinite}
+@keyframes portrait-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+a:focus-visible,button:focus-visible{outline:3px solid #087f8c;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.portrait-wrap{animation:none}.nav-links a,.brand-mark,.resume-link,.button-primary,.button-outline,.social-row a,.focus-card,.skill-tile,.project-card,.experience-card,.company-panel,.education-card,.contact-actions a,.back-top{transition:none}}
+
