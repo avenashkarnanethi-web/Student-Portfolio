@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./App.css";
+
+* { outline-color: #7c3aed; }
+body { background: #fff; color: #111827; }
+svg { flex-shrink: 0; }

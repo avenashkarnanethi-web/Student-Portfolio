@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F2EAE0" />
+  <g opacity="0.35">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800" stroke="#D5C4B2" stroke-width="1" />
+    <path d="M160 0V500M320 0V500M480 0V500M640 0V500" stroke="#D5C4B2" stroke-width="1" />
+  </g>
+  <!-- Neural graph nodes -->
+  <path d="M210 175L400 130L590 195M210 175L400 265L590 195M210 325L400 265L590 330M210 325L400 370L590 330" stroke="#C45A3B" stroke-opacity="0.45" stroke-width="2.5" />
+  <circle cx="210" cy="175" r="20" fill="#FAF6F0" stroke="#2B1D16" stroke-width="2.5" />
+  <circle cx="210" cy="325" r="20" fill="#FAF6F0" stroke="#2B1D16" stroke-width="2.5" />
+  <circle cx="400" cy="130" r="22" fill="#C45A3B" />
+  <circle cx="400" cy="265" r="28" fill="#2B1D16" />
+  <circle cx="400" cy="370" r="20" fill="#FAF6F0" stroke="#C45A3B" stroke-width="2.5" />
+  <circle cx="590" cy="195" r="22" fill="#FAF6F0" stroke="#2B1D16" stroke-width="2.5" />
+  <circle cx="590" cy="330" r="22" fill="#C45A3B" fill-opacity="0.85" />
+  <rect x="285" y="424" width="230" height="34" rx="17" fill="#FAF6F0" stroke="#E4D7C7" />
+  <text x="400" y="446" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#5E4B3E" letter-spacing="1.4">
+    AI &amp; ML PROJECT SLOT 01
+  </text>
+</svg>
